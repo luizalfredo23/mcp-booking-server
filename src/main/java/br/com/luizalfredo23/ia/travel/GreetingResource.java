@@ -1,4 +1,4 @@
-package br.com.luizalfredo23;
+package br.com.luizalfredo23.ia.travel;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
